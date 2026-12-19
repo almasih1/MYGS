@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "mygs-runtime"
+version = "0.0.1"
+description = "Experimental dependency-aware task execution primitives"
+requires-python = ">=3.10"
+[tool.setuptools]
+py-modules = ["mygs"]
